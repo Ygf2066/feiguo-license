@@ -1,12 +1,12 @@
 {
-  "code": 2006107,
-  "proto": "0.1.60",
+  "code": 2006108,
+  "proto": "0.1.63",
   "abi": "arm64-v8a",
   "file": "libduanju_core_stream.so",
-  "size": 15880240,
-  "sha256": "81ed4d7e5c2eb20bd1313c94ca6ea62f0060300b2d0b412199d4c9077562ff39",
-  "publishedAt": "2026-11-26 09:31:46",
-  "note": "链路验证：60 协议",
+  "size": 15928792,
+  "sha256": "ced058f5943ae13c1250a94af85c8b84cc02c6357459dfb000d7c451a7d6cf75",
+  "publishedAt": "2026-12-17 21:12:03",
+  "note": "跟版063：v5单接口+Argus/Ladon签名，修复空响应",
   "urls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/Ygf2066/feiguo-license/main/stream/libduanju_core_stream.so",
     "https://raw.githubusercontent.com/Ygf2066/feiguo-license/main/stream/libduanju_core_stream.so",
